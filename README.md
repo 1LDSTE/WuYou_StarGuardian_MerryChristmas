@@ -4,7 +4,7 @@
 
 ## 在线试玩（GitHub Pages）
 
-- **在线体验地址**：https://maggie-ho.github.io/christmas-gesture-wonderland/
+- **在线体验地址**：https://1ldste.github.io/WuYou_StarGuardian_MerryChristmas/
 - **手势开启提示**：请在 **Chrome / Safari** 中打开在线链接并允许**摄像头权限**，即可开启实时手势魔法；若不便开摄像头，也完整支持**鼠标 / 触控板 / 触屏 / 键盘**交互。
 
 ---
